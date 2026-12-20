@@ -1,0 +1,5 @@
+Bolti Clock's English time announcements were synthesized using Piper's
+en_US-ljspeech-medium model trained on the public-domain LJ Speech dataset.
+https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD
+https://keithito.com/LJ-Speech-Dataset/
+Speech was filtered, level-adjusted and encoded as MP3 at 22,050 Hz.

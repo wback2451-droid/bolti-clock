@@ -1,0 +1,7 @@
+Bolti Clock's Hindi time announcements were synthesized with Piper's
+hi_IN-priyamvada-medium voice model, trained by PravalX.
+Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/hi/hi_IN/priyamvada/medium/MODEL_CARD
+The model card credits AI4Bharat IndicNLP Corpus under CC BY-NC-SA 4.0:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+The clock audio was generated from time phrases, level-normalized, grouped by
+hour, and encoded as MP3 for browser playback.

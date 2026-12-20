@@ -1,0 +1,4 @@
+Bolti Clock's Urdu time announcements were synthesized as complete sentences
+using Piper and the Urdu female voice model from Arman Munir.
+https://huggingface.co/ArmanMunir/fetchly-urdu-tts-piper
+Speech was filtered, level-adjusted and encoded as MP3 at 22,050 Hz.
